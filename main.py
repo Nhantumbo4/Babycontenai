@@ -1,0 +1,1 @@
+# FastAPI backend com integração GPT, ElevenLabs, DALL·E, YouTube, TikTok

@@ -1,0 +1,3 @@
+# Como usar o Baby Content AI
+
+Passos para rodar no GitHub e Render...
